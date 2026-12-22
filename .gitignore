@@ -1,0 +1,12 @@
+.env
+.python-version
+*.md
+*.txt
+*.pdf
+*._collection_*/
+*_collection/
+__pycache__/
+google/
+documents/
+.DS_Store
+.vscode/
